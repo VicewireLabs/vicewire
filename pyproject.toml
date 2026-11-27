@@ -1,0 +1,10 @@
+[project]
+name = "vicewire"
+version = "0.1.0"
+description = "Solana devnet wallet pairing, checkout and mission reward rehearsals for a game companion"
+requires-python = ">=3.13,<3.14"
+dependencies = ["solders==0.26.0"]
+license = "Apache-2.0"
+
+[tool.uv]
+package = false

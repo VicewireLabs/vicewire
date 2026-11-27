@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en" data-mode="session" data-purchase="false">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vicewire | Story Mode</title>
+  <link rel="icon" href="/mark.png">
+  <link rel="stylesheet" href="/pair.css">
+  <script type="module" src="/pair.js"></script>
+</head>
+<body>
+  <header><strong class="network"><img src="/mark.png" alt="" width="28" height="19">Vicewire</strong><span id="session-label">Private session</span></header>
+  <main>
+    <section aria-labelledby="title">
+      <div class="network"><span>Solana Devnet</span></div>
+      <h1 id="title">Pair your wallet</h1>
+      <p id="description">Choose the account whose SOL balance you want to see in Story Mode.</p>
+      <div class="picker" id="wallet-picker" hidden>
+        <label for="wallet">Wallet</label><select id="wallet"></select>
+      </div>
+      <div class="picker" id="account-picker" hidden>
+        <label for="account">Public address</label><select id="account" aria-describedby="selected-address"></select>
+        <output id="selected-address" for="account"></output>
+      </div>
+      <section id="purchase" hidden aria-labelledby="purchase-title">
+        <h2 id="purchase-title">Purchase details</h2>
+        <p id="purchase-item"></p>
+        <dl>
+          <div><dt>Merchant price<small id="merchant-address"></small></dt><dd id="price"></dd></div>
+          <div><dt>Service fee<small id="fee-address"></small></dt><dd id="service-fee"></dd></div>
+          <div><dt>Quoted network fee</dt><dd id="network-fee"></dd></div>
+          <div><dt>Total quoted</dt><dd id="total"></dd></div>
+          <div><dt>Recorded status</dt><dd id="receipt-state"></dd></div>
+        </dl>
+      </section>
+      <div class="actions">
+        <button id="action" type="button" disabled>Connect wallet</button>
+        <button id="change-wallet" class="secondary" type="button" hidden>Choose another wallet</button>
+      </div>
+      <p id="status" role="status" aria-live="polite">Looking for a compatible wallet in this browser.</p>
+      <code id="launch-command" hidden></code>
+    </section>
+    <aside aria-label="Game wallet display">
+      <img class="mark" src="/mark.png" width="108" height="73" alt="Vicewire">
+      <h2 id="panel-title">Vicewire wallet</h2>
+      <dl>
+        <div><dt>Network</dt><dd>Devnet</dd></div>
+        <div><dt>Access</dt><dd id="panel-access">View balance</dd></div>
+        <div><dt>Open in game</dt><dd><kbd id="hotkey">F6</kbd></dd></div>
+      </dl>
+      <output id="linked" hidden></output>
+    </aside>
+  </main>
+</body>
+</html>

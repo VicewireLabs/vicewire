@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.24)
+project(solana_watch LANGUAGES C CXX)
+set(SHVI_SDK "" CACHE PATH "Installed ScriptHook VI SDK")
+set(SHVI_BUILD_SIM OFF CACHE BOOL "" FORCE)
+include("${SHVI_SDK}/sdk/cmake/ShviMod.cmake")
+shvi_add_mod(solana_watch SOURCES watch.cpp NO_INSTALL)
