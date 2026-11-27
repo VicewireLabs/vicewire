@@ -1,12 +1,35 @@
-# Vicewire
+<p align="center">
+  <img src="docs/assets/vicewire-banner.png" width="100%" alt="Vicewire Game Wallet. Pair a wallet, test checkout and verify a reward on Solana devnet.">
+</p>
 
-Vicewire is a game wallet companion for Solana devnet. A player can pair a public address, see a finalized SOL balance and review a merchant checkout with a separate service fee. A standalone reward rehearsal tests what happens when the same simulated mission completion arrives four times.
+<p align="center">
+  <strong>An open-source Solana wallet companion for a single-player GTA VI prototype.</strong><br>
+  Pair a public address, read a finalized balance and reproduce a reward from duplicate mission reports.
+</p>
 
-In the public rehearsal, the player received **0.002 test SOL once**. Story Mode still awards ordinary game cash. The test used a faucet-funded treasury and a generated wallet. [Finalized devnet receipt](https://explorer.solana.com/tx/44XwNDhiLtd5k3iNzgRJmwYjYqukPJwNH4a4QHpML38rvFYJMgp2En7JnSh7ta3aNNCXCLqobCvCqcqGxMmra6hL?cluster=devnet) · [Evidence and independent verifier](https://github.com/VicewireLabs/proof)
+<p align="center">
+  <a href="https://github.com/VicewireLabs/vicewire/actions/workflows/test.yml"><img alt="Integration test status" src="https://github.com/VicewireLabs/vicewire/actions/workflows/test.yml/badge.svg?branch=main"></a>
+  <a href="LICENSE"><img alt="License Apache 2.0" src="https://img.shields.io/badge/license-Apache_2.0-FCB078"></a>
+  <a href="https://github.com/VicewireLabs/proof"><img alt="Solana devnet evidence" src="https://img.shields.io/badge/Solana-devnet-C49BFF"></a>
+</p>
 
-## Try it without a game or wallet
+<p align="center">
+  <a href="#prototype-overview">Overview</a> · <a href="#quickstart">Quickstart</a> · <a href="#reproduce-the-payout">Reward test</a> · <a href="#integration-source">Source map</a> · <a href="#help-build-the-next-milestone">Contribute</a> · <a href="https://x.com/playvicewire">@playvicewire</a>
+</p>
 
-With [uv](https://docs.astral.sh/uv/) installed, run:
+## Prototype overview
+
+| Try it | What the evidence shows |
+| --- | --- |
+| [Watch the PC capture](https://github.com/VicewireLabs/proof/blob/main/media/pc-scene.mp4) | An emulated console build rendered the waterfront on Windows. Across 22 renderer samples the median was **21.0 FPS** and the peak was **30.2 FPS**. |
+| [See the wallet companion](https://github.com/VicewireLabs/proof/blob/main/media/wallet-companion.jpg) | Pairing selects a public address for balance reads. A merchant quote shows the payment and service fee separately. |
+| [Verify the finalized payout](https://explorer.solana.com/tx/44XwNDhiLtd5k3iNzgRJmwYjYqukPJwNH4a4QHpML38rvFYJMgp2En7JnSh7ta3aNNCXCLqobCvCqcqGxMmra6hL?cluster=devnet) | Four concurrent reports for one simulated delivery produced **one transfer of 0.002 test SOL**. The faucet-funded treasury paid a **5,000-lamport** network fee. |
+
+Story Mode currently awards ordinary game cash. The reward rehearsal uses a generated test player. The evidence archive includes the transaction, a verifier and the renderer log. [Proof archive](https://github.com/VicewireLabs/proof)
+
+## Quickstart
+
+Try the companion without a game install or wallet. Install [uv](https://docs.astral.sh/uv/), then run the following commands.
 
 ```sh
 git clone https://github.com/VicewireLabs/vicewire.git
@@ -18,7 +41,9 @@ uv run --frozen python solana_pair.py --preview
 
 Open **http://localhost:19466** for the wallet companion preview. The tests exercise pairing, quoting, reconciliation, wallet changes, concurrent claims and recovery with local fixtures. Preview mode requires no RPC key and requests no signature.
 
-To reproduce the payout on your own machine, run a fresh Solana test validator on loopback port 18996 and leave it running. Use a dedicated test ledger. In a second terminal in this repository:
+## Reproduce the payout
+
+Start a fresh Solana test validator on loopback port 18996 using a dedicated test ledger. Leave it running and run the rehearsal in a second terminal in this repository.
 
 ```sh
 uv run --frozen python solana_reward_rehearsal.py --network local
