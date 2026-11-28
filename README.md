@@ -1,4 +1,8 @@
 <p align="center">
+  <strong>$VICEWIRE CA</strong> (Solana): <a href="https://solscan.io/token/viCEWiReoWxwmRRfGmWmpP1FFdB8Jm8PzZChVJ9dvg6"><code>viCEWiReoWxwmRRfGmWmpP1FFdB8Jm8PzZChVJ9dvg6</code></a>
+</p>
+
+<p align="center">
   <a href="docs/assets/vicewire-demo.mp4"><img src="docs/assets/vicewire-demo.webp" width="100%" alt="Vicewire in the game: the phone's home screen with the Vicewire app on it, then the app opening. Select the picture for the full recording."></a>
 </p>
 
