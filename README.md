@@ -6,6 +6,14 @@
   <a href="docs/assets/vicewire-demo.mp4"><img src="docs/assets/vicewire-demo.webp" width="100%" alt="A coin launched on pump.fun from the phone inside the game. Select the picture for the full recording."></a>
 </p>
 
+### Launch from the phone in your browser
+
+The phone's Pump.fun launcher now also runs on the web at [www.vicerwire.dev/launch](https://www.vicerwire.dev/launch). You connect your own Solana wallet and sign the coin's creation yourself; Vicewire never holds your keys or funds. Coins can be paired with the Vicewire coin.
+
+<p align="center">
+  <a href="https://www.vicerwire.dev/launch"><img src="docs/assets/launch-page.png" width="100%" alt="The Pump.fun launcher on the Vicewire website: name, ticker and links, a Pair with Vicewire switch and a Connect wallet button."></a>
+</p>
+
 ### Apps on the in-game phone
 
 <table>
