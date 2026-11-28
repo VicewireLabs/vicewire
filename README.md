@@ -32,6 +32,11 @@
       <strong>Jupiter</strong><br>
       Live Jupiter quotes inside the game: pick any token, type an amount, see what you get and the route.
     </td>
+    <td width="33%" valign="top">
+      <a href="docs/assets/phone-telegram.mp4"><img src="docs/assets/phone-telegram.webp" alt="The Telegram app on the in-game phone showing public channels"></a><br>
+      <strong>Telegram</strong><br>
+      Takes the place of the game's own messaging app: public channels load live, scroll the list, open one, or search any channel by name.
+    </td>
   </tr>
 </table>
 
