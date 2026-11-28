@@ -14,6 +14,14 @@ The phone's Pump.fun launcher now also runs on the web at [www.vicerwire.dev/lau
   <a href="https://www.vicerwire.dev/launch"><img src="docs/assets/launch-page.png" width="100%" alt="The Pump.fun launcher on the Vicewire website: name, ticker and links, a Pair with Vicewire switch and a Connect wallet button."></a>
 </p>
 
+### Explore every coin launched through Vicewire
+
+[www.vicerwire.dev/browse](https://www.vicerwire.dev/browse) lists the Vicewire coin and every coin launched from the game phone or from the website, ordered by market cap or by newest. Each card shows the coin's picture, live market cap, 24 hour change and volume, its age, its creator and where it was launched, and links to the coin on pump.fun. Game-phone launches are read from the chain, so a new one appears without a site update.
+
+<p align="center">
+  <a href="https://www.vicerwire.dev/browse"><img src="docs/assets/explore-page.png" width="390" alt="The Explore page on the Vicewire website: a Launch a coin button, Market cap and Newest tabs, and the Vicewire coin's card with its market cap, 24 hour change and volume."></a>
+</p>
+
 ### Apps on the in-game phone
 
 <table>
