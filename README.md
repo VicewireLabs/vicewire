@@ -6,6 +6,28 @@
   <a href="docs/assets/vicewire-demo.mp4"><img src="docs/assets/vicewire-demo.webp" width="100%" alt="A coin launched on pump.fun from the phone inside the game. Select the picture for the full recording."></a>
 </p>
 
+### Apps on the in-game phone
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="docs/assets/phone-pumpfun.mp4"><img src="docs/assets/phone-pumpfun.webp" alt="The Pump.fun app on the in-game phone creating a coin"></a><br>
+      <strong>Pump.fun</strong><br>
+      Launch a coin from the phone. The game draws the app and signs with the wallet it gives the player.
+    </td>
+    <td width="33%" valign="top">
+      <a href="docs/assets/phone-wallet.mp4"><img src="docs/assets/phone-wallet.webp" alt="The Vicewire wallet app on the in-game phone"></a><br>
+      <strong>Vicewire wallet</strong><br>
+      The game wallet's live SOL balance and dollar value, token holdings, a QR to receive and a send form up to its review screen.
+    </td>
+    <td width="33%" valign="top">
+      <a href="docs/assets/phone-dex.mp4"><img src="docs/assets/phone-dex.webp" alt="The DEX Screener app on the in-game phone"></a><br>
+      <strong>DEX Screener</strong><br>
+      Trending Solana tokens, token pages with a price chart, and search, read live from DEX Screener.
+    </td>
+  </tr>
+</table>
+
 <p align="center">
   <strong>An open-source Solana wallet companion for a single-player GTA VI prototype.</strong><br>
   Pair a public address, read a finalized balance and reproduce a reward from duplicate mission reports.
