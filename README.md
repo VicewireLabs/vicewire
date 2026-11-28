@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="docs/assets/vicewire-demo.mp4"><img src="docs/assets/vicewire-demo.webp" width="100%" alt="Vicewire in the game: the phone's home screen with the Vicewire app on it, then the app opening. Select the picture for the full recording."></a>
+  <a href="docs/assets/vicewire-demo.mp4"><img src="docs/assets/vicewire-demo.webp" width="100%" alt="A coin launched on pump.fun from the phone inside the game. Select the picture for the full recording."></a>
 </p>
 
 <p align="center">
