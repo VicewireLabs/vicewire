@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/assets/vicewire-banner.png" width="100%" alt="Vicewire Game Wallet. Pair a wallet, test checkout and verify a reward on Solana devnet.">
+  <a href="docs/assets/vicewire-demo.mp4"><img src="docs/assets/vicewire-demo.webp" width="100%" alt="Vicewire in the game: the phone's home screen with the Vicewire app on it, then the app opening. Select the picture for the full recording."></a>
 </p>
 
 <p align="center">
