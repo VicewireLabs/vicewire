@@ -54,6 +54,11 @@
       <strong>Magic Eden</strong><br>
       Magic Eden inside the game: browse Solana collections with live floors, volume, listings and each item.
     </td>
+    <td width="33%" valign="top">
+      <a href="docs/assets/phone-x.mp4"><img src="docs/assets/phone-x.webp" alt="The X app on the in-game phone showing an account's posts"></a><br>
+      <strong>X</strong><br>
+      X inside the game: the gallery app is a live reader with a list of accounts, their latest posts with pictures, and search.
+    </td>
   </tr>
 </table>
 
