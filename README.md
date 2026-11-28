@@ -43,6 +43,13 @@
       Solana network status inside the game: live transactions per second, slot, epoch progress, validators and fees, read from the chain.
     </td>
   </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="docs/assets/phone-fomo.mp4"><img src="docs/assets/phone-fomo.webp" alt="The FOMO app on the in-game phone showing the live feed"></a><br>
+      <strong>FOMO</strong><br>
+      FOMO inside the game: the live FOMO feed, trending tokens and token pages with their charts.
+    </td>
+  </tr>
 </table>
 
 <p align="center">
