@@ -49,6 +49,11 @@
       <strong>FOMO</strong><br>
       FOMO inside the game: the live FOMO feed, trending tokens and token pages with their charts.
     </td>
+    <td width="33%" valign="top">
+      <a href="docs/assets/phone-magiceden.mp4"><img src="docs/assets/phone-magiceden.webp" alt="The Magic Eden app on the in-game phone showing Solana collections"></a><br>
+      <strong>Magic Eden</strong><br>
+      Magic Eden inside the game: browse Solana collections with live floors, volume, listings and each item.
+    </td>
   </tr>
 </table>
 
