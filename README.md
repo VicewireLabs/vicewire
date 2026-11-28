@@ -26,6 +26,13 @@
       Trending Solana tokens, token pages with a price chart, and search, read live from DEX Screener.
     </td>
   </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="docs/assets/phone-jupiter.mp4"><img src="docs/assets/phone-jupiter.webp" alt="The Jupiter app on the in-game phone showing a live quote"></a><br>
+      <strong>Jupiter</strong><br>
+      Live Jupiter quotes inside the game: pick any token, type an amount, see what you get and the route.
+    </td>
+  </tr>
 </table>
 
 <p align="center">
