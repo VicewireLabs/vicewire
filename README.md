@@ -37,6 +37,11 @@
       <strong>Telegram</strong><br>
       Takes the place of the game's own messaging app: public channels load live, scroll the list, open one, or search any channel by name.
     </td>
+    <td width="33%" valign="top">
+      <a href="docs/assets/phone-solana-network.mp4"><img src="docs/assets/phone-solana-network.webp" alt="The Solana network status app on the in-game phone"></a><br>
+      <strong>Solana network</strong><br>
+      Solana network status inside the game: live transactions per second, slot, epoch progress, validators and fees, read from the chain.
+    </td>
   </tr>
 </table>
 
