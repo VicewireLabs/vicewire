@@ -114,8 +114,8 @@ What landed in the build since the phone apps, newest first.
       The car on the game's own traffic driver. Select the picture for the recording.
     </td>
     <td width="50%" valign="top">
-      <img src="docs/assets/build-wraps.jpg" width="100%" alt="Three curated wraps on a '97 Penumbra FF in the Vice Vinyl shop"><br>
-      Three curated wraps on the Penumbra at Vice Vinyl, taken in game.
+      <img src="docs/assets/build-wraps.jpg" width="100%" alt="A curated wrap on a '97 Penumbra FF in the Vice Vinyl shop"><br>
+      A curated wrap on the Penumbra at Vice Vinyl, taken in game.
     </td>
   </tr>
 </table>
