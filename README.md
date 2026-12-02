@@ -76,6 +76,48 @@ The phone's Pump.fun launcher now also runs on the web at [www.vicerwire.dev/lau
       X inside the game: the gallery app is a live reader with a list of accounts, their latest posts with pictures, and search.
     </td>
   </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="docs/assets/phone-gmgn.mp4"><img src="docs/assets/phone-gmgn.webp" alt="The GMGN app on the in-game phone showing the live Trending list"></a><br>
+      <strong>GMGN</strong><br>
+      GMGN inside the game: the live Trending list with market cap, volume and the 1m to 24h tabs, plus the Smart money feed.
+    </td>
+  </tr>
+</table>
+
+### Build log
+
+What landed in the build since the phone apps, newest first.
+
+**1 December 2026**
+- The [second player kit](https://github.com/VicewireLabs/second-player-kit) moved to the Foxhound build, with a join launcher and a meeting point. In the first two-PC run both players joined one room over the relay and were placed on the same street, a few metres apart. Drawing each player's character on the other screen is the work in progress.
+
+**30 November 2026**
+- The [second player kit](https://github.com/VicewireLabs/second-player-kit) is public: the layer build, the plugin and the source changes a second PC needs to join.
+- The [Play page](https://www.vicerwire.dev/play) is open. Access is by password.
+- The stream ran 74 hours straight with an AI playing the game, then paused to free the PC for the next build work.
+
+**29 November 2026**
+- Curated wraps render on the '97 Penumbra FF at Vice Vinyl, with the menu previews drawing.
+- The AI player has a map of all 149 stores and banks it can rob, each with a road approach point, read from the game's own map data.
+- The in-game payment app reads Vicewire in 13 languages, and the payment and ATM screens carry the Vicewire mark.
+
+**28 November 2026**
+- The car drives itself. The player's car is handed to the game's own traffic driver, which follows the roads and takes the corners.
+- GMGN joined the phone.
+- The coin's market cap shows live on the game HUD.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="docs/assets/build-drive.mp4"><img src="docs/assets/build-drive.webp" width="100%" alt="The player's car driving itself through Vice City traffic"></a><br>
+      The car on the game's own traffic driver. Select the picture for the recording.
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/assets/build-wraps.jpg" width="100%" alt="Three curated wraps on a '97 Penumbra FF in the Vice Vinyl shop"><br>
+      Three curated wraps on the Penumbra at Vice Vinyl, taken in game.
+    </td>
+  </tr>
 </table>
 
 <p align="center">
